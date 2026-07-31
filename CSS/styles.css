@@ -1,0 +1,91 @@
+/*selector {
+    propiedad: valor
+}*/
+
+h1,
+h2,
+h3{
+
+    font-family: "Cormorant Garamond", serif;
+
+}
+
+p{
+
+    font-family: "Montserrat", sans-serif;
+
+}
+
+header
+h1 {font-family: "Cormorant Garamond", serif;
+    font-size:3rem;
+
+    font-weight:700;
+
+    color:#000000;
+text-align: center;}
+
+nav {text-align: center;}
+
+h2{
+    font-family: "Cormorant Garamond", serif;
+    font-size:2rem;
+
+    font-weight:600;
+color: #6B2A0A;}
+
+h3 {
+    font-family: "Cormorant Garamond", serif;
+}
+
+p{
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:1rem;
+
+    font-weight:400;
+
+
+}
+
+a {list-style: none;
+text-decoration: none;}
+
+.sobre-mi, footer { 
+    background-color: #6B2A0A;
+
+    color: #FFFFFF;
+}
+ footer {text-align: center;}
+
+ .fuente {
+    color: #FFFFFF;
+ }
+
+
+
+
+
+ .presentacion {
+text-align: center;}
+
+.fotografa, .servicio {background-color: #6B2A0A;
+color: #FFFFFF;}
+
+/*Estilos proyecto falta*/
+
+.introduccion-servicios, .contacto, .contactanos { text-align: center;}
+
+h3 {
+    font-size: 28px;
+    color: #FFFFFF;
+    background-color: #6B2A0A;
+}
+
+.image-proyecto {
+     width: 300px;
+
+    height: auto;
+}
+
